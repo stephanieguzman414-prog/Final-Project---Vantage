@@ -1,0 +1,5 @@
+gl_entry_id,txn_date,department_id,account_id,amount,reference,status
+900728,2024-03-31,SLS,6500,323.85,GL-900728,posted
+902218,2024-06-12,OPS,4000,-1228.55,GL-902218,posted
+901923,2024-08-20,RND,6200,760.59,GL-901923,posted
+900033,2024-01-27,RND,4000,-1088.31,GL-900033,posted
